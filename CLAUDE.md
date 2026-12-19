@@ -25,6 +25,10 @@ A private **website** (no native app) for one owner, used on Mac and iPhone, to 
 - No analytics, trackers or third-party scripts; self-hosted fonts; never log health values.
 - No medical claims.
 
-## Commands (filled in once the app exists)
-- Dev server: TBD · Unit tests: TBD · Playwright screenshots: TBD
-- Design check: `sh .claude/skills/impeccable/scripts/impeccable detect src/` (Impeccable is a submodule in `vendor/impeccable`; run `git submodule update --init` after cloning)
+## Commands
+- Install: `npm install` (then `git submodule update --init` for Impeccable in `vendor/impeccable`)
+- Dev server: `npm run dev` (http://localhost:3000)
+- Unit tests: `npm test` · Typecheck: `npm run typecheck` · Lint: `npm run lint`
+- Smoke tests + screenshots: `npm run e2e` (builds, serves on :3100, runs `tests/e2e/`); screenshots only: `npm run screenshots` → `screenshots/<iphone|mac>/<theme>/` (git-ignored)
+- Design check: `npm run design:check` (static) or `sh .claude/skills/impeccable/scripts/impeccable detect http://localhost:3000/<page>` (rendered)
+- Playwright is pinned to the preinstalled Chromium version (1.63.0); do not run `playwright install`.

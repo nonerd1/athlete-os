@@ -1,0 +1,580 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-19T01:48:43.450Z",
+  "title": "Design System: Athlete OS",
+  "extensions": {
+    "colorMeta": {
+      "glass-ground": {
+        "role": "neutral",
+        "displayName": "Glass Ground",
+        "canonical": "#0c131c",
+        "oklch": "oklch(18.4% 0.021 -105.0)",
+        "tonalRamp": [
+          "#080b10",
+          "#20242b",
+          "#3a4049",
+          "#565e69",
+          "#757e8a",
+          "#979faa",
+          "#bec5ce",
+          "#eaeff6"
+        ]
+      },
+      "glass-ink": {
+        "role": "neutral",
+        "displayName": "Glass Ink",
+        "canonical": "#f3f5f7",
+        "oklch": "oklch(96.9% 0.003 -112.1)",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#232425",
+          "#3f4041",
+          "#5c5e5f",
+          "#7c7d7f",
+          "#9d9ea0",
+          "#c3c4c5",
+          "#edeeef"
+        ]
+      },
+      "glass-ink-muted": {
+        "role": "neutral",
+        "displayName": "Glass Ink Muted",
+        "canonical": "#bcc6d1",
+        "oklch": "oklch(82.2% 0.019 -109.4)",
+        "tonalRamp": [
+          "#080c0f",
+          "#20252a",
+          "#3a4048",
+          "#575f67",
+          "#767e88",
+          "#979fa8",
+          "#bec5cc",
+          "#eaeff5"
+        ]
+      },
+      "glass-ink-faint": {
+        "role": "neutral",
+        "displayName": "Glass Ink Faint",
+        "canonical": "#93a0ae",
+        "oklch": "oklch(70.0% 0.025 -109.8)",
+        "tonalRamp": [
+          "#070c11",
+          "#1e252c",
+          "#38414a",
+          "#545f6b",
+          "#737f8b",
+          "#95a0ab",
+          "#bcc5cf",
+          "#e8eff7"
+        ]
+      },
+      "warm-white-accent": {
+        "role": "primary",
+        "displayName": "Warm White Accent",
+        "canonical": "#ece6da",
+        "oklch": "oklch(92.6% 0.017 84.6)",
+        "tonalRamp": [
+          "#0d0b07",
+          "#27241e",
+          "#433f38",
+          "#625d54",
+          "#827d72",
+          "#a29e95",
+          "#c8c4bc",
+          "#f1eee8"
+        ]
+      },
+      "accent-ink": {
+        "role": "primary",
+        "displayName": "Accent Ink",
+        "canonical": "#111820",
+        "oklch": "oklch(20.6% 0.019 -107.9)",
+        "tonalRamp": [
+          "#080b0f",
+          "#20252a",
+          "#3a4048",
+          "#575e68",
+          "#767e88",
+          "#989fa8",
+          "#bec5cc",
+          "#eaeff5"
+        ]
+      },
+      "focus-blue": {
+        "role": "neutral",
+        "displayName": "Focus Blue",
+        "canonical": "#9fc8ff",
+        "oklch": "oklch(82.3% 0.089 -104.1)",
+        "tonalRamp": [
+          "#010b1e",
+          "#0f2440",
+          "#264164",
+          "#3e5f8b",
+          "#5b7faf",
+          "#80a1cc",
+          "#abc6ec",
+          "#dbf1ff"
+        ]
+      },
+      "band-green": {
+        "role": "data",
+        "displayName": "Band Green",
+        "canonical": "#3ccf72",
+        "oklch": "oklch(75.7% 0.180 151.2)",
+        "tonalRamp": [
+          "#001400",
+          "#003200",
+          "#00520f",
+          "#007525",
+          "#009843",
+          "#4ab86e",
+          "#86db9c",
+          "#c0ffcf"
+        ]
+      },
+      "band-yellow": {
+        "role": "data",
+        "displayName": "Band Yellow",
+        "canonical": "#f2c53d",
+        "oklch": "oklch(84.1% 0.153 89.6)",
+        "tonalRamp": [
+          "#180600",
+          "#371f00",
+          "#593a00",
+          "#7d5700",
+          "#9f7700",
+          "#bd9a31",
+          "#dfc173",
+          "#ffedb1"
+        ]
+      },
+      "band-red": {
+        "role": "data",
+        "displayName": "Band Red",
+        "canonical": "#ff6153",
+        "oklch": "oklch(69.5% 0.195 28.2)",
+        "tonalRamp": [
+          "#290000",
+          "#510000",
+          "#7d0003",
+          "#ac1c18",
+          "#d54237",
+          "#f17264",
+          "#ffa293",
+          "#ffd5c8"
+        ]
+      },
+      "chart-blue": {
+        "role": "data",
+        "displayName": "Chart Blue",
+        "canonical": "#4a9cf2",
+        "oklch": "oklch(68.1% 0.151 -108.1)",
+        "tonalRamp": [
+          "#00082a",
+          "#002351",
+          "#00407b",
+          "#0a5fa8",
+          "#3180cf",
+          "#62a2e9",
+          "#93c9ff",
+          "#c9f3ff"
+        ]
+      },
+      "chart-orange": {
+        "role": "data",
+        "displayName": "Chart Orange",
+        "canonical": "#e76624",
+        "oklch": "oklch(66.1% 0.177 43.7)",
+        "tonalRamp": [
+          "#260000",
+          "#4c0000",
+          "#761900",
+          "#a33200",
+          "#cb530c",
+          "#e77d4e",
+          "#ffaa84",
+          "#ffdbbd"
+        ]
+      },
+      "chart-teal": {
+        "role": "data",
+        "displayName": "Chart Teal",
+        "canonical": "#00a888",
+        "oklch": "oklch(65.2% 0.126 172.7)",
+        "tonalRamp": [
+          "#001308",
+          "#003020",
+          "#004f3a",
+          "#007257",
+          "#009476",
+          "#4fb398",
+          "#88d6bf",
+          "#c2feea"
+        ]
+      },
+      "calm-ground": {
+        "role": "neutral",
+        "displayName": "Calm Ground",
+        "canonical": "#eef0e8",
+        "oklch": "oklch(95.1% 0.011 118.0)",
+        "tonalRamp": [
+          "#0b0b09",
+          "#242421",
+          "#3f403b",
+          "#5d5e58",
+          "#7c7e77",
+          "#9e9f99",
+          "#c3c5c0",
+          "#eeefeb"
+        ]
+      },
+      "calm-card": {
+        "role": "neutral",
+        "displayName": "Calm Card",
+        "canonical": "#fffdf9",
+        "oklch": "oklch(99.4% 0.006 84.6)",
+        "tonalRamp": [
+          "#0c0b0a",
+          "#252422",
+          "#41403d",
+          "#5f5d5a",
+          "#7f7d7a",
+          "#a09e9b",
+          "#c5c4c1",
+          "#efeeec"
+        ]
+      },
+      "sage-accent": {
+        "role": "primary",
+        "displayName": "Sage Accent",
+        "canonical": "#2f6b57",
+        "oklch": "oklch(48.2% 0.071 168.9)",
+        "tonalRamp": [
+          "#001008",
+          "#062b20",
+          "#1d493b",
+          "#346a57",
+          "#528a76",
+          "#7aab98",
+          "#a7cfbf",
+          "#d8f7ea"
+        ]
+      },
+      "editorial-paper": {
+        "role": "neutral",
+        "displayName": "Editorial Paper",
+        "canonical": "#f4efe4",
+        "oklch": "oklch(95.3% 0.016 86.4)",
+        "tonalRamp": [
+          "#0d0b07",
+          "#26241f",
+          "#433f39",
+          "#615d55",
+          "#817d73",
+          "#a29e96",
+          "#c7c4bd",
+          "#f1eee8"
+        ]
+      },
+      "editorial-ink": {
+        "role": "neutral",
+        "displayName": "Editorial Ink",
+        "canonical": "#1a1814",
+        "oklch": "oklch(21.0% 0.008 84.6)",
+        "tonalRamp": [
+          "#0c0b09",
+          "#252421",
+          "#413f3c",
+          "#605d59",
+          "#7f7d78",
+          "#a09e9a",
+          "#c6c4c0",
+          "#f0eeeb"
+        ]
+      },
+      "oxblood-accent": {
+        "role": "primary",
+        "displayName": "Oxblood Accent",
+        "canonical": "#7c2d20",
+        "oklch": "oklch(41.0% 0.113 31.6)",
+        "tonalRamp": [
+          "#1e0100",
+          "#41130b",
+          "#662b20",
+          "#8f4537",
+          "#b46354",
+          "#d2897a",
+          "#f1b2a6",
+          "#ffe1d6"
+        ]
+      },
+      "night-ground": {
+        "role": "neutral",
+        "displayName": "Night Ground",
+        "canonical": "#050506",
+        "oklch": "oklch(11.6% 0.003 -74.1)",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#242425",
+          "#3f3f41",
+          "#5d5d5f",
+          "#7d7d7f",
+          "#9e9ea0",
+          "#c4c4c5",
+          "#eeeeef"
+        ]
+      },
+      "night-surface": {
+        "role": "neutral",
+        "displayName": "Night Surface",
+        "canonical": "#0e0f11",
+        "oklch": "oklch(16.8% 0.004 -95.6)",
+        "tonalRamp": [
+          "#0b0b0c",
+          "#232425",
+          "#3f4042",
+          "#5c5e60",
+          "#7c7d80",
+          "#9d9ea1",
+          "#c3c4c6",
+          "#eeeef0"
+        ]
+      },
+      "amber-accent": {
+        "role": "primary",
+        "displayName": "Amber Accent",
+        "canonical": "#f2b84b",
+        "oklch": "oklch(81.7% 0.140 80.1)",
+        "tonalRamp": [
+          "#1a0500",
+          "#3a1c00",
+          "#5d3600",
+          "#825200",
+          "#a67200",
+          "#c49642",
+          "#e4be7c",
+          "#ffeab8"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The page headline sentence only."
+      },
+      "display-mobile": {
+        "displayName": "Display (iPhone)",
+        "purpose": "The headline below 1024 px."
+      },
+      "stat": {
+        "displayName": "Stat",
+        "purpose": "The one number on a card."
+      },
+      "heading": {
+        "displayName": "Heading",
+        "purpose": "Card and section titles, session names, dialog titles."
+      },
+      "subheading": {
+        "displayName": "Subheading",
+        "purpose": "Section names inside a page, empty-state titles."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "All running text and table cells."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Uppercase metric-card titles; small caps in Editorial."
+      }
+    },
+    "themes": {
+      "glass": {
+        "fonts": "Archivo (wdth 112)",
+        "ground": "#0c131c",
+        "accent": "#ece6da",
+        "blur": "22px on headline panel, nav, sheets"
+      },
+      "calm": {
+        "fonts": "Figtree",
+        "ground": "#eef0e8",
+        "accent": "#2f6b57",
+        "blur": "none"
+      },
+      "editorial": {
+        "fonts": "Bodoni Moda + Libre Franklin",
+        "ground": "#f4efe4",
+        "accent": "#7c2d20",
+        "blur": "none"
+      },
+      "night": {
+        "fonts": "Red Hat Display + Red Hat Text",
+        "ground": "#050506",
+        "accent": "#f2b84b",
+        "blur": "none"
+      }
+    },
+    "shadows": [
+      {
+        "name": "card-glass",
+        "value": "0 1px 0 rgb(255 255 255 / 0.04) inset, 0 12px 32px -16px rgb(0 0 0 / 0.6)",
+        "purpose": "Glass tiles"
+      },
+      {
+        "name": "card-calm",
+        "value": "0 1px 2px rgb(40 50 40 / 0.05), 0 8px 24px -12px rgb(40 50 40 / 0.14)",
+        "purpose": "Calm tiles"
+      },
+      {
+        "name": "sheet-glass",
+        "value": "0 -8px 40px -12px rgb(0 0 0 / 0.7)",
+        "purpose": "Sheets and toasts"
+      },
+      {
+        "name": "ring-glow",
+        "value": "drop-shadow(0 0 18px color-mix(in srgb, var(--ring-color) 45%, transparent))",
+        "purpose": "The recovery ring only (Glass)"
+      }
+    ],
+    "motion": [
+      {
+        "name": "dur-fast",
+        "value": "120ms",
+        "purpose": "Hover and press feedback"
+      },
+      {
+        "name": "dur-base",
+        "value": "150ms",
+        "purpose": "State changes, sheet entrance"
+      },
+      {
+        "name": "dur-reveal",
+        "value": "560ms",
+        "purpose": "The one-time ring fill on load"
+      },
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "All transitions"
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "md",
+        "value": "768px",
+        "purpose": "Tab bar becomes the icon rail"
+      },
+      {
+        "name": "lg",
+        "value": "1024px",
+        "purpose": "Full sidebar, 12-column grid, larger display"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The one main action in a view.",
+      "html": "<button class=\"ds-btn ds-btn-primary\">Log this workout</button>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;min-height:2.75rem;padding:0 1rem;border-radius:999px;font:650 .8125rem/1 Archivo,system-ui,sans-serif;border:1px solid transparent;cursor:pointer;transition:background-color 120ms cubic-bezier(.16,1,.3,1),transform 120ms cubic-bezier(.16,1,.3,1)}.ds-btn-primary{background:#ece6da;color:#111820}.ds-btn-primary:hover{background:#fff}.ds-btn:active{transform:scale(.98)}.ds-btn:focus-visible{outline:2px solid #9fc8ff;outline-offset:2px}"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Supporting actions.",
+      "html": "<button class=\"ds-btn ds-btn-secondary\">Edit targets</button>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;justify-content:center;min-height:2.75rem;padding:0 1rem;border-radius:999px;font:650 .8125rem/1 Archivo,system-ui,sans-serif;cursor:pointer;transition:background-color 120ms}.ds-btn-secondary{background:rgb(255 255 255/.06);color:#f3f5f7;border:1px solid rgb(255 255 255/.12)}.ds-btn-secondary:hover{background:rgb(255 255 255/.09);border-color:rgb(255 255 255/.22)}.ds-btn:active{transform:scale(.98)}.ds-btn:focus-visible{outline:2px solid #9fc8ff;outline-offset:2px}"
+    },
+    {
+      "name": "Tile",
+      "kind": "card",
+      "refersTo": "tile",
+      "description": "The single card used everywhere.",
+      "html": "<section class=\"ds-tile\"><h2 class=\"ds-label\">HRV</h2><p class=\"ds-stat\">66<span>ms</span></p><p class=\"ds-cap\">30-day average 60 ms</p></section>",
+      "css": ".ds-tile{background:rgb(17 25 34/.8);border:1px solid rgb(255 255 255/.12);border-radius:1.5rem;padding:1.25rem;color:#f3f5f7;font-family:Archivo,system-ui,sans-serif;box-shadow:0 1px 0 rgb(255 255 255/.04) inset,0 12px 32px -16px rgb(0 0 0/.6)}.ds-label{margin:0 0 1rem;font-size:.6875rem;font-weight:650;letter-spacing:.1em;text-transform:uppercase;color:#bcc6d1}.ds-stat{margin:0;font-size:2.75rem;font-weight:560;line-height:1;font-variant-numeric:tabular-nums}.ds-stat span{font-size:1.0625rem;color:#bcc6d1;margin-left:.25rem}.ds-cap{margin:.25rem 0 0;font-size:.8125rem;color:#bcc6d1}"
+    },
+    {
+      "name": "Headline Panel",
+      "kind": "custom",
+      "description": "The signature: the sentence, colored by the Whoop band on Today.",
+      "html": "<section class=\"ds-hl\"><h1><span class=\"ds-lead\">Recovery is strong.</span> Whoop recovery is 72%.</h1><p>HRV 66 ms vs your 60 ms average / 7h 48m sleep</p></section>",
+      "css": ".ds-hl{background:rgb(22 31 42/.52);backdrop-filter:blur(22px) saturate(140%);border:1px solid rgb(255 255 255/.22);border-radius:1.5rem;padding:2rem;color:#f3f5f7;font-family:Archivo,system-ui,sans-serif}.ds-hl h1{margin:0;font-size:3.25rem;font-weight:560;font-stretch:112%;line-height:1.08;letter-spacing:-.025em}.ds-lead{color:#3ccf72}.ds-hl p{margin:1rem 0 0;color:#bcc6d1;font-size:.9375rem}"
+    },
+    {
+      "name": "Input",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Number entry with a unit suffix.",
+      "html": "<label class=\"ds-field\"><span>Weight</span><input class=\"ds-input\" value=\"175.9\" inputmode=\"decimal\"></label>",
+      "css": ".ds-field{display:grid;gap:.25rem;font-family:Archivo,system-ui,sans-serif}.ds-field span{font-size:.75rem;font-weight:600;color:#bcc6d1}.ds-input{height:2.75rem;padding:0 .75rem;border-radius:.75rem;background:rgb(255 255 255/.06);color:#f3f5f7;border:1px solid rgb(255 255 255/.12);font-size:1rem;font-variant-numeric:tabular-nums}.ds-input:hover{border-color:rgb(255 255 255/.22)}.ds-input:focus-visible{outline:2px solid #9fc8ff;border-color:transparent}"
+    },
+    {
+      "name": "Segmented Control",
+      "kind": "nav",
+      "description": "Sub-tabs and the theme switcher.",
+      "html": "<div class=\"ds-seg\"><button aria-pressed=\"true\">Year</button><button>Progress</button></div>",
+      "css": ".ds-seg{display:inline-flex;gap:2px;padding:3px;border-radius:999px;background:rgb(255 255 255/.06);border:1px solid rgb(255 255 255/.12);font-family:Archivo,system-ui,sans-serif}.ds-seg button{min-height:2.25rem;padding:0 .75rem;border:0;border-radius:999px;background:transparent;color:#bcc6d1;font-size:.8125rem;font-weight:600;cursor:pointer}.ds-seg button:hover{color:#f3f5f7}.ds-seg button[aria-pressed=true]{background:#ece6da;color:#111820}.ds-seg button:focus-visible{outline:2px solid #9fc8ff}"
+    },
+    {
+      "name": "Status Pill",
+      "kind": "chip",
+      "refersTo": "pill",
+      "description": "State with words; tinted only for status.",
+      "html": "<span class=\"ds-pill ds-pos\">On track</span> <span class=\"ds-pill\">Planned</span>",
+      "css": ".ds-pill{display:inline-flex;align-items:center;min-height:1.5rem;padding:0 .5rem;border-radius:999px;font:600 .75rem Archivo,system-ui,sans-serif;background:rgb(255 255 255/.06);color:#bcc6d1;border:1px solid rgb(255 255 255/.12)}.ds-pos{background:rgb(75 212 126/.14);color:#4bd47e;border-color:transparent}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Sentence First",
+    "overview": "**Creative North Star: \"The Sentence First\"**\n\nEvery page opens with one sentence, set large, that says what matters right now: \"Recovery is strong. Whoop recovery is 72%.\" The cards below are proof, not the message. The site is used by one person, mostly glanced at on an iPhone in the morning and reviewed on a Mac at a desk, so the headline must read in two seconds and every number must be tappable to log.\n\nThe four themes are one structure with different materials. **Glass** (default) puts the owner's photo under a dark tint with frosted glass on the few surfaces that float (headline panel, navigation, sheets). **Calm** is a pale sage-to-sand ground with warm white cards. **Editorial** is warm paper with hairline rules, a Bodoni headline and no boxes. **Night** is near-black, flat, with thin borders and no blur. A theme changes color, type, radius, shadow and background. It never changes layout, content or behavior.\n\nRejected: walls of equal stat tiles with no sentence, neon accents, gradient text, decorative glass on every card, and animation for its own sake.\n\n**Key Characteristics:**\n- A plain-language headline on every page; on Today its first words take the Whoop band color.\n- A bento grid of quiet cards (12 columns at ≥1024 px, 2 columns on iPhone).\n- Tabular numerals everywhere numbers sit in columns.\n- Whoop's green / yellow / red only for recovery state; chart hues only for data.\n- Micro motion only: 120–150 ms transitions, one 560 ms ring fill on load.",
+    "keyCharacteristics": [
+      "A plain-language headline on every page; on Today its first words take the Whoop band color.",
+      "A bento grid of quiet cards (12 columns at ≥1024 px, 2 columns on iPhone).",
+      "Tabular numerals everywhere numbers sit in columns.",
+      "Whoop's green / yellow / red only for recovery state; chart hues only for data.",
+      "Micro motion only: 120–150 ms transitions, one 560 ms ring fill on load."
+    ],
+    "rules": [
+      {
+        "name": "The Band Owns Green Rule",
+        "body": "Green, yellow and red mean Whoop recovery state, or positive / warning / negative status with a label beside them. They never decorate, and they never mark a chart series.",
+        "section": "colors"
+      },
+      {
+        "name": "The Text Stays Ink Rule",
+        "body": "Values, labels and legends are set in ink tokens, never in a series color. A colored dot or line beside the text carries identity.",
+        "section": "colors"
+      },
+      {
+        "name": "The Three Panes Rule",
+        "body": "Only the headline panel, the navigation and sheets use `backdrop-filter` (22px blur, 140% saturation, Glass only), each with a solid fallback for `prefers-reduced-transparency` and for browsers without the effect. Blur is never animated.",
+        "section": "elevation"
+      },
+      {
+        "name": "The One Glow Rule",
+        "body": "Only the recovery ring on Today glows, tinted by its band.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** open every page with a headline sentence from `lib/headline.ts`.",
+      "**Do** use tokens (`var(--ink-2)`, `var(--chart-1)`) for every color, size and radius; the only literal colors are the `theme-color` values in `layout.tsx`, which must exist before CSS loads.",
+      "**Do** keep transitions at 120–150 ms and honor `prefers-reduced-motion`.",
+      "**Do** label demo data and placeholders on screen.",
+      "**Do** put the title of a card first and its meta (date, phase, \"Today's session\") underneath."
+    ],
+    "donts": [
+      "**Don't** put an uppercase label above a heading (an eyebrow); labels title metric cards only.",
+      "**Don't** add blur to more than the three panes, or animate `backdrop-filter`.",
+      "**Don't** use band colors or status colors for chart series or decoration.",
+      "**Don't** use gradient text, side stripes on cards, or emoji as icons; icons are Lucide at 16 / 20 / 24 px.",
+      "**Don't** show kg or km anywhere."
+    ]
+  }
+}

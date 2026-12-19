@@ -111,10 +111,10 @@ Theme-specific variables live under `[data-theme="glass|calm|editorial|night"]`.
 
 | Theme | Feel | Surface treatment | Display font | Body / data font | Background |
 |---|---|---|---|---|---|
-| **Glass** (default) | Moody, premium, like the reel | Frosted translucent cards, 1 px light borders, soft glow on ONE element per view | Geist (or Inter) | Geist / Geist Mono | Owner's photo + dark overlay |
-| **Calm** | Soft, light, relaxed | Light warm cards, subtle shadows, rounded (radius-xl/2xl) | Plus Jakarta Sans | Plus Jakarta Sans / Geist Mono | Soft pale gradient, no photo (photo optional, faded) |
-| **Editorial** | Magazine, refined | Warm off-white page, **no glass**, 1 px rules, generous whitespace, small-caps labels | Cormorant Garamond (or Playfair Display) | DM Sans / Geist Mono | Plain warm paper tone |
-| **Night** | Near-black, OLED-friendly, minimal | Flat dark surfaces, thin borders, no blur at all | Geist | Geist / Geist Mono | Solid black-ish, no photo |
+| **Glass** (default) | Moody, premium, like the reel | Frosted glass on the headline panel, nav and sheets; other cards semi-opaque slate; 1 px light borders; glow on the recovery ring only | Archivo (wide) | Archivo, tabular numerals | Owner's photo + dark overlay |
+| **Calm** | Soft, light, relaxed | Light warm cards, subtle shadows, rounded (radius-2xl) | Figtree | Figtree, tabular numerals | Soft pale sage-to-sand gradient, no photo |
+| **Editorial** | Magazine, refined | Warm off-white page, **no glass**, 1 px rules, generous whitespace, small-caps labels | Bodoni Moda | Libre Franklin, tabular numerals | Plain warm paper tone |
+| **Night** | Near-black, OLED-friendly, minimal | Flat dark surfaces, thin borders, no blur at all | Red Hat Display | Red Hat Text, tabular numerals | Solid black-ish, no photo |
 
 Theme switch: segmented control in the header (Mac) and in Settings (both). Persist in the database setting + `localStorage` fallback. Default: Glass.
 
@@ -245,3 +245,4 @@ Native app, AI coach/chat, multi-user, social sharing, Apple Health/Google Fit i
 
 ## 14. Change log
 - **Dec 19, 2026 (review round 2):** website only (no app); widget moved to P3 via Scriptable; Whoop Recovery % replaces the home-made readiness formula; navigation is Today · Train · Nutrition · Plan + Settings; Sources page folded into Settings → Data; demo data separated from real data (no `is_demo` columns); workout log is after-the-fact; true 1RM tests; "day fully logged" + trend weight for calibration; weight pace and last-week summary cards; password hash moved to the database; DB-backed rate limiting; self-hosted fonts; design tools = Impeccable + dataviz (no frontend-design skill); old P3 extras renumbered to P4.
+- **Dec 19, 2026 (Phase 0 build):** fonts changed at the owner's request (no Geist / Plus Jakarta Sans): Archivo (Glass), Figtree (Calm), Bodoni Moda + Libre Franklin (Editorial), Red Hat Display + Red Hat Text (Night), all self-hosted; no monospace font (tabular numerals instead). shadcn components written by hand on Radix (ui.shadcn.com is not reachable from the build machine). Phase 0 runs on an in-memory client store (`lib/store.tsx`); demo off shows an empty dataset dated today. Export JSON/CSV works from the browser already; import checks the file but saves from Phase 1. Labels no longer sit above headings (Impeccable craft floor): card titles come first, their date or phase underneath.
