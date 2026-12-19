@@ -27,7 +27,7 @@ function FormFooter({ onCancel, dataUi }: { onCancel: () => void; dataUi: string
   );
 }
 
-function useDemoSuffix() {
+export function useDemoSuffix() {
   const { isDemo } = useStore();
   return isDemo ? " Demo mode: kept until you reload." : "";
 }

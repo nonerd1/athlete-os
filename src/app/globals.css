@@ -283,6 +283,10 @@ button.tile:hover {
   font-variant-numeric: tabular-nums;
   transition: border-color var(--dur-fast) var(--ease-out), background-color var(--dur-fast) var(--ease-out);
 }
+input.input,
+select.input {
+  height: var(--tap);
+}
 .input::placeholder {
   color: var(--ink-3);
 }

@@ -11,7 +11,7 @@ const rhDisplay = Red_Hat_Display({ subsets: ["latin"], variable: "--font-redhat
 const rhText = Red_Hat_Text({ subsets: ["latin"], variable: "--font-redhat-text", display: "swap", preload: false });
 
 export const metadata: Metadata = {
-  title: "Athlete OS",
+  title: { default: "Athlete OS", template: "%s · Athlete OS" },
   description: "Private training dashboard.",
   robots: { index: false, follow: false },
   manifest: "/manifest.webmanifest",
