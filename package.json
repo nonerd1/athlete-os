@@ -10,7 +10,7 @@
     "typecheck": "next typegen && tsc --noEmit",
     "test": "vitest run",
     "e2e": "playwright test --trace off",
-    "screenshots": "playwright test tests/e2e/screenshots.spec.ts --trace off",
+    "screenshots": "playwright test tests/e2e/screenshots.spec.ts --trace off && node scripts/screenshot-index.mjs",
     "design:check": "sh .claude/skills/impeccable/scripts/impeccable detect src/"
   },
   "dependencies": {
@@ -20,8 +20,7 @@
     "radix-ui": "^1.9.1",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "recharts": "^3.11.3",
-    "zod": "^4.6.7"
+    "recharts": "^3.11.3"
   },
   "devDependencies": {
     "@playwright/test": "1.63.0",
