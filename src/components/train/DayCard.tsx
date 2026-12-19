@@ -9,7 +9,7 @@ import { plannedSets } from "@/lib/volume";
 import { REST_DAY_NOTES } from "@/data/templates";
 import type { Template, Workout } from "@/lib/types";
 
-type Status = "logged" | "today" | "planned" | "missed" | "rest";
+type Status = "logged" | "today" | "planned" | "missed" | "rest" | "before";
 
 export function DayCard({ date, dayKey, dayLabel, template, workout, test, today }: {
   date: ISODate;
@@ -20,10 +20,11 @@ export function DayCard({ date, dayKey, dayLabel, template, workout, test, today
   test: Workout | null;
   today: ISODate;
 }) {
-  const { data } = useStore();
+  const { data, settings } = useStore();
   const offset = diffDays(date, today); // > 0 means the day is in the past
   const isToday = offset === 0;
-  const status: Status = workout ? "logged" : !template ? "rest" : isToday ? "today" : offset > 0 ? "missed" : "planned";
+  const before = date < settings.weekOneStart;
+  const status: Status = workout ? "logged" : !template ? "rest" : isToday ? "today" : before ? "before" : offset > 0 ? "missed" : "planned";
   const name = (id: string) => data.exercises.find((e) => e.id === id)?.name ?? id;
 
   return (
@@ -32,13 +33,13 @@ export function DayCard({ date, dayKey, dayLabel, template, workout, test, today
       aria-current={isToday ? "date" : undefined}
       className={clsx("tile flex flex-col", isToday && "ring-2 ring-[var(--accent)]")}
     >
-      <header className="mb-3 flex items-center justify-between gap-2">
-        <p className="t-label">
-          {dayLabel} · {formatShort(date)}
-        </p>
-        <StatusPill status={status} />
+      <header className="flex items-start justify-between gap-2">
+        <h3 className="t-heading">{workout?.name ?? template?.name ?? "Rest day"}</h3>
+        <span className="mt-1 shrink-0"><StatusPill status={status} /></span>
       </header>
-      <p className="t-heading">{workout?.name ?? template?.name ?? "Rest day"}</p>
+      <p className="mt-1 text-[length:var(--text-sm)] font-semibold text-ink-2">
+        {dayLabel}, {formatShort(date)}
+      </p>
       {template ? (
         <ul className="mt-3 flex flex-col gap-1 text-[length:var(--text-sm)] text-ink-2">
           {template.exercises.map((e) => (
@@ -79,6 +80,8 @@ function StatusPill({ status }: { status: Status }) {
       return <span className="pill pill-positive"><Check size={14} aria-hidden /> Logged</span>;
     case "today":
       return <span className="pill">Today</span>;
+    case "before":
+      return <span className="pill">Before week 1</span>;
     case "missed":
       return <span className="pill pill-warning">Not logged</span>;
     case "planned":

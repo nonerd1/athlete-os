@@ -66,6 +66,12 @@ a {
   text-underline-offset: 0.2em;
 }
 
+p,
+li,
+dd {
+  text-wrap: pretty;
+}
+
 /* ---------- Background (photo / gradient / plain per theme) ---------- */
 
 .app-bg {
@@ -286,6 +292,11 @@ button.tile:hover {
 input.input,
 select.input {
   height: var(--tap);
+  min-width: 0;
+}
+input.input[type="date"] {
+  display: flex;
+  align-items: center;
 }
 .input::placeholder {
   color: var(--ink-3);

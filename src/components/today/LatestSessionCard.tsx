@@ -20,7 +20,7 @@ export function LatestSessionCard({ s }: { s: TodaySummary }) {
   }
   const exName = l.top ? data.exercises.find((e) => e.id === l.top!.exerciseId)?.name : null;
   return (
-    <Link href={`/train?tab=log&workout=${l.workout.id}`} className="tile col-span-2 lg:col-span-4" data-ui="today.latest-session-card" aria-label={`Latest session: ${l.workout.name}, ${formatWithWeekday(l.workout.date)}. Open in the log.`}>
+    <Link href={`/train?tab=log&workout=${l.workout.id}`} className="tile col-span-2 lg:col-span-4" data-ui="today.latest-session-card">
       <header className="mb-4 flex min-h-6 items-center justify-between gap-3">
         <h2 className="t-label">Latest session</h2>
         {l.isPR && (

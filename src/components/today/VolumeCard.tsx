@@ -1,8 +1,23 @@
+"use client";
+
 import { Tile, TileHeader } from "@/components/ui/Tile";
+
+import { EmptyState } from "@/components/ui/EmptyState";
+import { useStore } from "@/lib/store";
+import { formatWithWeekday } from "@/lib/dates";
 import type { TodaySummary } from "@/lib/summary";
 
 export function VolumeCard({ s }: { s: TodaySummary }) {
+  const { settings } = useStore();
   const v = s.volume;
+  if (s.today < settings.weekOneStart) {
+    return (
+      <Tile data-ui="today.volume-card" aria-labelledby="volume-title" className="col-span-2 lg:col-span-4">
+        <TileHeader id="volume-title" title="Weekly volume" />
+        <EmptyState title={`Training starts ${formatWithWeekday(settings.weekOneStart)}`} body={`Week 1 plans ${v.plannedWeek} working sets over ${v.sessionsPlanned} sessions. This card tracks them against the week.`} />
+      </Tile>
+    );
+  }
   const pctDone = v.plannedWeek ? (v.done / v.plannedWeek) * 100 : 0;
   const pctPlanned = v.plannedWeek ? (v.plannedToDate / v.plannedWeek) * 100 : 0;
   return (

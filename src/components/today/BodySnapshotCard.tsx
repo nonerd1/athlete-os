@@ -9,7 +9,7 @@ export function BodySnapshotCard({ s }: { s: TodaySummary }) {
   const vsPlan = b.trend != null && b.plan != null ? b.trend - b.plan : null;
   const RateIcon = b.rate == null ? Minus : b.rate < 0 ? ArrowDownRight : ArrowUpRight;
   return (
-    <Link href="/plan?tab=progress" className="tile col-span-2 lg:col-span-5" data-ui="today.body-card" aria-label="Body snapshot. Open progress charts.">
+    <Link href="/plan?tab=progress" className="tile col-span-2 lg:col-span-5" data-ui="today.body-card">
       <header className="mb-4 flex min-h-6 items-center justify-between gap-3">
         <h2 className="t-label">Body</h2>
         {b.pace && <span className={b.pace === "on pace" ? "pill pill-positive" : "pill pill-warning"}>{b.pace === "on pace" ? "On pace" : b.pace.charAt(0).toUpperCase() + b.pace.slice(1)}</span>}
