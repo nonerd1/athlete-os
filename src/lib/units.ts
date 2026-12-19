@@ -3,6 +3,8 @@
 const int = new Intl.NumberFormat("en-US", { maximumFractionDigits: 0 });
 const one = new Intl.NumberFormat("en-US", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
 
+/** Bar weights and lift maxes are whole pounds. */
+export const formatLiftLb = (n: number) => `${int.format(Math.round(n))} lb`;
 export const formatInt = (n: number) => int.format(n);
 export const formatOne = (n: number) => one.format(n);
 

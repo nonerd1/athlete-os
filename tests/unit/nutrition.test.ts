@@ -13,3 +13,11 @@ describe("nutrition", () => {
     expect(t).toEqual({ count: 2, kcal: 800, proteinG: 20, carbsG: 10, fatG: 4 });
   });
 });
+
+import { niceScale } from "@/components/charts/TimeChart";
+describe("niceScale", () => {
+  it("rounds bounds to a plain step", () => {
+    expect(niceScale(141, 173)).toEqual({ lo: 140, hi: 180, ticks: [140, 150, 160, 170, 180] });
+    expect(niceScale(174.6, 180.9).ticks).toEqual([174, 176, 178, 180, 182]);
+  });
+});
