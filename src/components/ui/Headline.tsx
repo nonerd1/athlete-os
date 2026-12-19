@@ -34,8 +34,8 @@ export function Headline({ data, dataUi, aside, actions, colorLead = false }: {
           <p className="mt-4 flex flex-wrap gap-x-3 gap-y-1 text-[length:var(--text-base)] text-ink-2">
             {data.subline.map((s, i) => (
               <span key={s} className="inline-flex items-center gap-3">
-                {i > 0 && <span aria-hidden className="text-ink-3">/</span>}
                 {s}
+                {i < data.subline.length - 1 && <span aria-hidden className="text-ink-3">/</span>}
               </span>
             ))}
           </p>
