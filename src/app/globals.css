@@ -475,6 +475,59 @@ select.input {
   animation: sheet-in var(--dur-base) var(--ease-out);
 }
 
+/* Theme swatches (Settings): each preview carries its own data-theme */
+.theme-swatch {
+  background-color: var(--ground);
+  background-image: var(--bg-overlay), var(--bg-image);
+  background-size: cover;
+  background-position: center;
+  color: var(--ink);
+}
+.swatch-panel {
+  background: var(--panel-fallback);
+  border: 1px solid var(--line);
+}
+.t-swatch-display {
+  font-family: var(--font-display);
+  font-weight: var(--display-weight);
+  font-size: var(--text-lg);
+  line-height: 1.2;
+}
+
+/* Switch */
+.switch {
+  position: relative;
+  flex-shrink: 0;
+  width: 3rem;
+  height: 1.75rem;
+  border-radius: var(--radius-pill);
+  background: var(--chart-muted);
+  border: 1px solid var(--line-strong);
+  cursor: pointer;
+  transition: background-color var(--dur-fast) var(--ease-out);
+}
+.switch[data-state="checked"] {
+  background: var(--accent);
+  border-color: transparent;
+}
+.switch:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+.switch-thumb {
+  display: block;
+  width: 1.25rem;
+  height: 1.25rem;
+  margin-left: 0.1875rem;
+  border-radius: 999px;
+  background: var(--ink);
+  transition: transform var(--dur-fast) var(--ease-out);
+}
+.switch[data-state="checked"] .switch-thumb {
+  transform: translateX(1.25rem);
+  background: var(--accent-ink);
+}
+
 /* Chart tooltip */
 .chart-tooltip {
   display: flex;
