@@ -1,0 +1,60 @@
+/* Night: near-black for OLED, flat surfaces, thin borders, no blur. One amber accent. */
+[data-theme="night"] {
+  color-scheme: dark;
+  --font-display: var(--font-redhat-display), system-ui, sans-serif;
+  --font-body: var(--font-redhat-text), system-ui, sans-serif;
+  --display-stretch: 100%;
+  --display-weight: 600;
+
+  --ground: #050506;
+  --bg-image: none;
+  --bg-overlay: none;
+
+  --surface: #0e0f11;
+  --surface-2: #16181b;
+  --surface-hover: #141619;
+  --panel: #0e0f11;
+  --panel-blur: none;
+  --panel-fallback: #0e0f11;
+  --sheet: #0e0f11;
+  --nav: #050506;
+  --line: #202328;
+  --line-strong: #353a41;
+
+  --ink: #eceef0;
+  --ink-2: #a3a9b0;
+  --ink-3: #848b93;
+
+  --accent: #f2b84b;
+  --accent-ink: #1a1206;
+  --accent-hover: #f7c96f;
+  --focus: #8ab4ff;
+
+  --theme-positive: #45cc72;
+  --theme-negative: #ff7468;
+  --theme-warning: #f2b84b;
+  --positive-subtle: rgb(69 204 114 / 0.12);
+  --negative-subtle: rgb(255 116 104 / 0.12);
+  --warning-subtle: rgb(242 184 75 / 0.12);
+
+  --band-green: #34c46a;
+  --band-yellow: #e9b93a;
+  --band-red: #ff5f52;
+  --ring-track: #1c1f23;
+  --signature-glow: none;
+
+  --chart-1: #4a9cf2;
+  --chart-2: #e76624;
+  --chart-3: #00a888;
+  --chart-dot: rgb(74 156 242 / 0.45);
+  --chart-grid: #1a1c20;
+  --chart-axis: #2e3238;
+  --chart-reference: #a3a9b0;
+  --chart-muted: #23262b;
+
+  --radius-card: var(--radius-lg);
+  --tile-border: 1px solid var(--line);
+  --shadow-card: none;
+  --shadow-sheet: 0 -1px 0 #202328;
+  --theme-color: #050506;
+}

@@ -1,0 +1,60 @@
+/* Glass (default): the owner's photo under a dark tint; frosted panels on a few surfaces only. */
+[data-theme="glass"] {
+  color-scheme: dark;
+  --font-display: var(--font-archivo), system-ui, sans-serif;
+  --font-body: var(--font-archivo), system-ui, sans-serif;
+  --display-stretch: 112%;
+  --display-weight: 560;
+
+  --ground: #0c131c;
+  --bg-image: url("/backgrounds/placeholder-glass.svg");
+  --bg-overlay: linear-gradient(180deg, rgb(8 12 18 / 0.5) 0%, rgb(8 12 18 / 0.68) 55%, rgb(8 12 18 / 0.82) 100%);
+
+  --surface: rgb(17 25 34 / 0.8);
+  --surface-2: rgb(255 255 255 / 0.06);
+  --surface-hover: rgb(255 255 255 / 0.09);
+  --panel: rgb(22 31 42 / 0.52);
+  --panel-blur: blur(22px) saturate(140%);
+  --panel-fallback: rgb(19 27 37 / 0.94);
+  --sheet: rgb(20 28 38 / 0.9);
+  --nav: rgb(12 18 26 / 0.62);
+  --line: rgb(255 255 255 / 0.12);
+  --line-strong: rgb(255 255 255 / 0.22);
+
+  --ink: #f3f5f7;
+  --ink-2: #bcc6d1;
+  --ink-3: #93a0ae;
+
+  --accent: #ece6da;
+  --accent-ink: #111820;
+  --accent-hover: #ffffff;
+  --focus: #9fc8ff;
+
+  --theme-positive: #4bd47e;
+  --theme-negative: #ff7a6e;
+  --theme-warning: #f2c53d;
+  --positive-subtle: rgb(75 212 126 / 0.14);
+  --negative-subtle: rgb(255 122 110 / 0.14);
+  --warning-subtle: rgb(242 197 61 / 0.14);
+
+  --band-green: #3ccf72;
+  --band-yellow: #f2c53d;
+  --band-red: #ff6153;
+  --ring-track: rgb(255 255 255 / 0.1);
+  --signature-glow: drop-shadow(0 0 18px color-mix(in srgb, var(--ring-color) 45%, transparent));
+
+  --chart-1: #4a9cf2;
+  --chart-2: #e76624;
+  --chart-3: #00a888;
+  --chart-dot: rgb(74 156 242 / 0.5);
+  --chart-grid: rgb(255 255 255 / 0.08);
+  --chart-axis: rgb(255 255 255 / 0.22);
+  --chart-reference: #bcc6d1;
+  --chart-muted: rgb(255 255 255 / 0.16);
+
+  --radius-card: var(--radius-2xl);
+  --tile-border: 1px solid var(--line);
+  --shadow-card: 0 1px 0 rgb(255 255 255 / 0.04) inset, 0 12px 32px -16px rgb(0 0 0 / 0.6);
+  --shadow-sheet: 0 -8px 40px -12px rgb(0 0 0 / 0.7);
+  --theme-color: #0c131c;
+}

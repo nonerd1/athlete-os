@@ -1,0 +1,60 @@
+/* Editorial: a quiet magazine page. Warm paper, hairline rules, no glass, no shadows. */
+[data-theme="editorial"] {
+  color-scheme: light;
+  --font-display: var(--font-bodoni), "Bodoni 72", Didot, serif;
+  --font-body: var(--font-franklin), system-ui, sans-serif;
+  --display-stretch: 100%;
+  --display-weight: 500;
+
+  --ground: #f4efe4;
+  --bg-image: none;
+  --bg-overlay: none;
+
+  --surface: transparent;
+  --surface-2: #ece5d6;
+  --surface-hover: #efe9dc;
+  --panel: transparent;
+  --panel-blur: none;
+  --panel-fallback: transparent;
+  --sheet: #f7f3ea;
+  --nav: #f4efe4;
+  --line: #d6ccb8;
+  --line-strong: #1a1814;
+
+  --ink: #1a1814;
+  --ink-2: #4d463b;
+  --ink-3: #675f51;
+
+  --accent: #7c2d20;
+  --accent-ink: #fbf6ec;
+  --accent-hover: #651f15;
+  --focus: #2c64a8;
+
+  --theme-positive: #2f6f3a;
+  --theme-negative: #a3352a;
+  --theme-warning: #8a5e00;
+  --positive-subtle: #e4ead9;
+  --negative-subtle: #f1ddd5;
+  --warning-subtle: #f1e5c9;
+
+  --band-green: #2f7a3e;
+  --band-yellow: #a87400;
+  --band-red: #b0392a;
+  --ring-track: #e2d9c7;
+  --signature-glow: none;
+
+  --chart-1: #2c64a8;
+  --chart-2: #c2502e;
+  --chart-3: #178a6c;
+  --chart-dot: rgb(44 100 168 / 0.4);
+  --chart-grid: #e4dccb;
+  --chart-axis: #c9bea7;
+  --chart-reference: #4d463b;
+  --chart-muted: #dfd6c4;
+
+  --radius-card: 0;
+  --tile-border: 0;
+  --shadow-card: none;
+  --shadow-sheet: 0 -1px 0 #1a1814;
+  --theme-color: #f4efe4;
+}

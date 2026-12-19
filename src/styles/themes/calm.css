@@ -1,0 +1,60 @@
+/* Calm: soft daylight. Warm white cards on a pale sage-to-sand ground. */
+[data-theme="calm"] {
+  color-scheme: light;
+  --font-display: var(--font-figtree), system-ui, sans-serif;
+  --font-body: var(--font-figtree), system-ui, sans-serif;
+  --display-stretch: 100%;
+  --display-weight: 650;
+
+  --ground: #eef0e8;
+  --bg-image: linear-gradient(160deg, #e9eee4 0%, #f3f0e7 48%, #f6eee3 100%);
+  --bg-overlay: none;
+
+  --surface: #fffdf9;
+  --surface-2: #f3f1ea;
+  --surface-hover: #f7f4ec;
+  --panel: #fffdf9;
+  --panel-blur: none;
+  --panel-fallback: #fffdf9;
+  --sheet: #fffdf9;
+  --nav: rgb(255 253 249 / 0.92);
+  --line: rgb(29 38 33 / 0.1);
+  --line-strong: rgb(29 38 33 / 0.2);
+
+  --ink: #1d2621;
+  --ink-2: #4c5851;
+  --ink-3: #66716a;
+
+  --accent: #2f6b57;
+  --accent-ink: #ffffff;
+  --accent-hover: #24584a;
+  --focus: #2f6db0;
+
+  --theme-positive: #1e7a46;
+  --theme-negative: #b3412f;
+  --theme-warning: #8a6400;
+  --positive-subtle: #e3f1e7;
+  --negative-subtle: #f8e6e2;
+  --warning-subtle: #f6edd6;
+
+  --band-green: #1f8a4c;
+  --band-yellow: #b58300;
+  --band-red: #c8402f;
+  --ring-track: #ebe8df;
+  --signature-glow: none;
+
+  --chart-1: #2f6db0;
+  --chart-2: #c85f2b;
+  --chart-3: #1d8a70;
+  --chart-dot: rgb(47 109 176 / 0.42);
+  --chart-grid: #ece9e1;
+  --chart-axis: #cfcbc0;
+  --chart-reference: #4c5851;
+  --chart-muted: #e2ded4;
+
+  --radius-card: var(--radius-2xl);
+  --tile-border: 1px solid var(--line);
+  --shadow-card: 0 1px 2px rgb(40 50 40 / 0.05), 0 8px 24px -12px rgb(40 50 40 / 0.14);
+  --shadow-sheet: 0 -8px 40px -12px rgb(40 50 40 / 0.25);
+  --theme-color: #eef0e8;
+}

@@ -1,0 +1,69 @@
+/*
+ * Shared design tokens (all themes). See DESIGN.md.
+ * Spacing is a 4 px grid; the type scale is fixed rem (~1.2 ratio) for product UI.
+ */
+:root {
+  /* Spacing */
+  --space-0: 0;
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+
+  /* Type scale */
+  --text-label: 0.6875rem; /* 11px caps labels */
+  --text-xs: 0.75rem; /* 12 */
+  --text-sm: 0.8125rem; /* 13 */
+  --text-base: 0.9375rem; /* 15 */
+  --text-md: 1.0625rem; /* 17 */
+  --text-lg: 1.25rem; /* 20 */
+  --text-xl: 1.5rem; /* 24 */
+  --text-2xl: 2rem; /* 32 */
+  --text-stat: 2.5rem; /* 40, card hero numbers */
+  --text-display: 2.125rem; /* 34, headline on iPhone */
+  --leading-tight: 1.08;
+  --leading-snug: 1.25;
+  --leading-body: 1.5;
+  --tracking-label: 0.1em;
+  --tracking-display: -0.025em;
+
+  /* Radius */
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.25rem;
+  --radius-2xl: 1.5rem;
+  --radius-pill: 999px;
+
+  /* Motion */
+  --dur-fast: 120ms;
+  --dur-base: 150ms;
+  --dur-reveal: 560ms;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+
+  /* Layout */
+  --sidebar-w: 15rem;
+  --sidebar-w-compact: 4.5rem;
+  --tabbar-h: 4rem;
+  --header-h: 3.5rem;
+  --content-max: 80rem;
+  --tap: 2.75rem; /* 44px minimum touch target */
+
+  /* Status (fixed meaning; each theme tunes the step) */
+  --color-positive: var(--theme-positive);
+  --color-negative: var(--theme-negative);
+  --color-warning: var(--theme-warning);
+}
+
+@media (min-width: 1024px) {
+  :root {
+    --text-display: 3.25rem; /* 52 */
+    --text-stat: 2.75rem;
+  }
+}
